@@ -77,7 +77,7 @@ export default async function HomePage() {
             <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full px-4 py-1.5 mb-6">
               <span className="w-2 h-2 bg-sporting-green rounded-full animate-pulse" />
               <span className="text-white/80 text-xs md:text-sm font-medium uppercase tracking-wider">
-                Site de fã do Sporting CP
+                Sporting CP FAN WebSite
               </span>
             </div>
 
