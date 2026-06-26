@@ -34,6 +34,8 @@ const footerLinks = {
   },
 };
 
+import { siteLogo } from "@/lib/site-config";
+
 export default function Footer() {
   return (
     <footer className="bg-sporting-dark dark:bg-black text-white relative overflow-hidden">
@@ -51,7 +53,7 @@ export default function Footer() {
             <div className="sm:col-span-2 lg:col-span-1">
               <Link href="/" className="inline-flex items-center gap-3 group mb-4">
                 <div className="w-12 h-12 rounded-full overflow-hidden bg-white/90 shadow-lg shadow-sporting-green/30">
-                  <img src="/logo.svg" alt="Sporting CP logo" className="w-full h-full object-contain" />
+                  <img src={siteLogo} alt="Sporting CP logo" className="w-full h-full object-contain" />
                 </div>
                 <div>
                   <h3 className="font-heading font-bold text-lg leading-tight">

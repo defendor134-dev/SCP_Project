@@ -6,6 +6,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { cn } from "@/lib/utils";
 import SearchModal from "@/components/ui/SearchModal";
+import { siteLogo } from "@/lib/site-config";
 
 const navItems = [
   { label: "Início", href: "/" },
@@ -69,7 +70,7 @@ export default function Header() {
             {/* Logo */}
             <Link href="/" className="flex items-center gap-3 group">
               <div className="w-10 h-10 md:w-12 md:h-12 rounded-full overflow-hidden shadow-lg shadow-sporting-green/30 group-hover:shadow-sporting-green/50 transition-all duration-300 group-hover:scale-105 bg-white/90">
-                <Image src="/logo.svg" alt="Sporting CP logo" width={48} height={48} className="object-contain" />
+                <Image src={siteLogo} alt="Sporting CP logo" width={48} height={48} className="object-contain" />
               </div>
               <div className="hidden sm:block">
                 <h1 className="font-heading font-bold text-lg md:text-xl text-sporting-dark dark:text-white leading-tight">

@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { cn } from "@/lib/utils";
 import { formatDateShort, formatTime, timeAgo } from "@/lib/utils";
+import { siteHeroBg, siteFeatureBg } from "@/lib/site-config";
 import {
   getFeaturedNews,
   getLatestNews,
@@ -45,7 +46,7 @@ export default async function HomePage() {
           <div
             className="absolute inset-0 bg-cover bg-center bg-no-repeat scale-110 animate-fade-in"
             style={{
-              backgroundImage: "url('/hero-bg.svg')",
+              backgroundImage: `url('${siteHeroBg}')`,
             }}
           />
           <div className="hero-overlay" />
@@ -109,6 +110,39 @@ export default async function HomePage() {
           <div className="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
             <div className="w-6 h-10 border-2 border-white/30 rounded-full flex justify-center">
               <div className="w-1.5 h-3 bg-white/60 rounded-full mt-2 animate-bounce-slow" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="relative py-16 md:py-24 overflow-hidden">
+        <div
+          className="absolute inset-0 bg-cover bg-center opacity-80"
+          style={{ backgroundImage: `url('${siteFeatureBg}')` }}
+        />
+        <div className="absolute inset-0 bg-sporting-dark/75" />
+        <div className="relative z-10 container-sporting text-white">
+          <div className="max-w-4xl mx-auto text-center">
+            <p className="badge-green mb-3">VISUAL PREMIUM</p>
+            <h2 className="text-4xl md:text-5xl font-heading font-black mb-4">
+              O Sporting em imagens grandes e de alta qualidade
+            </h2>
+            <p className="text-base md:text-lg text-white/80 mb-8">
+              Aproveite um novo ambiente mais imersivo com fundos fortes e dinâmicos — ideal para mostrar o clube com impacto visual em todos os dispositivos.
+            </p>
+            <div className="grid gap-4 sm:grid-cols-2">
+              <div className="rounded-3xl border border-white/10 bg-white/10 p-6 backdrop-blur-xl">
+                <h3 className="text-xl font-semibold mb-2">Fundo de destaque</h3>
+                <p className="text-sm text-white/75">
+                  A imagem de hero agora usa um visual de alta qualidade, com contraste e estilo que realçam o conteúdo principal.
+                </p>
+              </div>
+              <div className="rounded-3xl border border-white/10 bg-white/10 p-6 backdrop-blur-xl">
+                <h3 className="text-xl font-semibold mb-2">Galeria Premium</h3>
+                <p className="text-sm text-white/75">
+                  Você pode trocar as imagens base a qualquer momento, mantendo o site exclusivo e com identidade própria.
+                </p>
+              </div>
             </div>
           </div>
         </div>

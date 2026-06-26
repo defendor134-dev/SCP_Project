@@ -6,14 +6,15 @@ import Footer from "@/components/layout/Footer";
 import ScrollToTop from "@/components/ui/ScrollToTop";
 import CookieConsent from "@/components/ui/CookieConsent";
 import ErrorBoundary from "@/components/ui/ErrorBoundary";
+import { siteName, siteUrl, siteLogoPng, siteOgImage } from "@/lib/site-config";
 
 export const metadata: Metadata = {
   title: {
-    default: "Sporting CP - Fan Site | Clube de Portugal",
+    default: siteName,
     template: "%s | Sporting CP",
   },
   description:
-    "Proyecto criado por um fã do Sporting Clube de Portugal. Acompanha todas as novidades, jogos, resultados, classificações e informações sobre o clube.",
+    "Projeto criado por um fã do Sporting Clube de Portugal. Acompanha todas as novidades, jogos, resultados, classificações e informações sobre o clube.",
   keywords: [
     "Sporting CP",
     "Sporting",
@@ -32,35 +33,35 @@ export const metadata: Metadata = {
   authors: [{ name: "Fã do Sporting CP" }],
   creator: "Fã do Sporting CP",
   publisher: "Fã do Sporting CP",
-  metadataBase: new URL("https://sporting-cp.vercel.app"),
+  metadataBase: new URL(siteUrl),
   openGraph: {
     type: "website",
     locale: "pt_PT",
     siteName: "Sporting CP",
-    title: "Sporting CP - Fan Site",
+    title: `${siteName}`,
     description:
       "Site criado por um fã do Sporting Clube de Portugal. Acompanha todas as novidades!",
-    url: "https://sporting-cp.vercel.app",
+    url: siteUrl,
     images: [
       {
-        url: "/og-image.jpg",
+        url: siteOgImage,
         width: 1200,
         height: 630,
-        alt: "Sporting CP - Clube de Portugal",
+        alt: `${siteName}`,
       },
       {
-        url: "/logo.png",
+        url: siteLogoPng,
         width: 512,
         height: 512,
-        alt: "Sporting CP logo",
+        alt: `${siteName} logo`,
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Sporting CP - Fan Site",
+    title: `${siteName}`,
     description: "Site criado por um fã do Sporting Clube de Portugal.",
-    images: ["/og-image.jpg"],
+    images: [siteOgImage],
   },
   robots: {
     index: true,
@@ -92,7 +93,7 @@ const jsonLd = {
   name: "Sporting Clube de Portugal",
   alternateName: "Sporting CP",
   url: "https://sporting-cp.vercel.app",
-  logo: "https://sporting-cp.vercel.app/logo.png",
+  logo: `${siteUrl}${siteLogoPng}`,
   foundingDate: "1906-07-01",
   founder: {
     "@type": "Person",
